@@ -7,5 +7,12 @@
     "verification": "https://www.youtube.com/watch?v=3yyhkYF3tzg",
     "showcase": "https://www.youtube.com/watch?v=mGtu4ahQLVE",
     "percentToQualify": 100,
-    "records": []
+    "records": [
+                           {
+            "user": "Mink178",
+            "link": "https://www.youtube.com/watch?v=qpHGpVHlXs8",
+            "percent": 100,
+            "hz": 480
+    }
+    ]
 }
